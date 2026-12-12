@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traffic Signs | RoadWise</title>
+  <link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-icon">✦</span> RoadWise</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="signs.html">Traffic Signs</a>
+      <a href="quiz.html">Safety Quiz</a>
+    </nav>
+  </header>
+<main>
+<section class="page-hero">
+  <p class="eyebrow">KNOW THE SIGNS</p>
+  <h1>Read the road.<br><span>Understand the signs.</span></h1>
+  <p>Traffic signs communicate important instructions and warnings. Learn what they mean before you travel.</p>
+</section>
+<section class="section signs-section">
+  <div class="filter-row" role="group" aria-label="Filter traffic signs">
+    <button class="filter-btn active" data-filter="all">All signs</button><button class="filter-btn" data-filter="regulatory">Regulatory</button><button class="filter-btn" data-filter="warning">Warning</button><button class="filter-btn" data-filter="information">Information</button>
+  </div>
+  <div class="signs-grid" id="signs-grid"></div>
+  <div class="sign-detail" id="sign-detail" aria-live="polite"><div class="detail-symbol">ⓘ</div><div><h3>Select a sign to learn more</h3><p>Click any card above to see its meaning and the safe action to take.</p></div></div>
+</section>
+<section class="safety-strip"><div><p class="eyebrow">READY TO PRACTICE?</p><h2>See how much you remember.</h2></div><a class="button button-yellow" href="quiz.html">Take the quiz →</a></section>
+</main>
+<footer class="footer">
+  <a class="brand" href="index.html">RoadWise</a>
+  <p>Learn today. Travel safely tomorrow.</p>
+  </footer>
+<script src="js/script.js"></script>
+</body></html>

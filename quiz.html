@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Road Safety Quiz | RoadWise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-icon">✦</span> RoadWise</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="signs.html">Traffic Signs</a>
+      <a class="active" href="quiz.html">Safety Quiz</a>
+    </nav>
+  </header>
+<main>
+<section class="page-hero quiz-hero">
+  <p class="eyebrow">LEARN • THINK • STAY SAFE</p>
+  <h1>Test your road<br><span>safety knowledge.</span></h1>
+  <p>Answer these 8 questions and see how road-ready you are.</p>
+</section>
+<section class="quiz-wrap">
+  <div class="quiz-top">
+    <span id="progress-label">QUESTION 1 OF 8</span>
+    <span id="progress-percent">12%</span>
+  </div>
+  <div class="progress-track">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+  <form id="quiz-form">
+    <div id="question-area"></div>
+    <button class="button button-yellow quiz-submit" id="submit-btn" type="submit">Submit answers →</button>
+  </form>
+  <div id="quiz-result" class="quiz-result" aria-live="polite" hidden></div>
+</section>
+</main>
+<footer class="footer">
+  <a class="brand" href="index.html">RoadWise</a>
+  <p>Learn today. Travel safely tomorrow.</p>
+  </footer>
+<script src="js/script.js"></script>
+</body></html>
